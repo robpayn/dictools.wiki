@@ -6,5 +6,5 @@ Example of using R devtools package to install the branch with the current test 
       subdir = "pkg",
       force = TRUE,
       build = TRUE
-    );
+    )
 
